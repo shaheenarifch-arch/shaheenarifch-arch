@@ -6,3 +6,5 @@ AI products for small businesses, agencies and executives, built in the Boston a
 - **[BLACK Edition](https://black.getservices.ai)**: executive AI workspace routing every request across Claude, GPT, Gemini, Perplexity and Grok.
 
 🤗 [GetServices.ai on Hugging Face](https://huggingface.co/getservices-ai) · 🌐 [getservices.ai](https://getservices.ai) · ✉️ agents@getservices.ai
+
+**Shaheen Arif** · Social worker serving Hopkinton & surrounding towns · Follow: [Facebook](https://www.facebook.com/profile.php?id=61597264301066) · [Instagram](https://www.instagram.com/shaheenarif.hopkinton1978/)
